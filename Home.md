@@ -1,0 +1,1 @@
+Notes for self: to generate a new release, simply create the release with appropriate tag. Name should be the same as the tag. Manifest and download will be attached automatically.
